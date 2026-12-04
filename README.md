@@ -101,9 +101,7 @@ While the interface demos, utility packages, and video walkthroughs above are fu
 
 ### Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-09090e?style=flat-square&logo=vercel&logoColor=white)](https://nayan-portfolio-nine.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-09090e?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nayan-darokar-468a85294/)
-[![Email](https://img.shields.io/badge/reachout.nayan%40gmail.com-09090e?style=flat-square&logo=gmail&logoColor=white)](mailto:reachout.nayan@gmail.com)
+**[Portfolio ↗](https://nayan-portfolio-nine.vercel.app/)** &nbsp;·&nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/nayan-darokar-468a85294/)** &nbsp;·&nbsp; **[reachout.nayan@gmail.com](mailto:reachout.nayan@gmail.com)**
 ---
 
 <div align="left">
