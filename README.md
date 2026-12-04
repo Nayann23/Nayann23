@@ -36,35 +36,33 @@ Live video demonstrations showcasing pipeline execution, deterministic agent loo
 
 ---
 
-### 🎥 Additional High-Fidelity Systems & Walkthroughs
+### Additional High-Fidelity Systems & Walkthroughs
 
-**ReviewScene AI** — Cinematic Review Intelligence ([Video Walkthrough ↗](https://lnkd.in/p/dUbFx6Z5))
-
-**Muvant OS** — Intelligent Relocation & Decision Intelligence ([Video Walkthrough ↗](https://lnkd.in/p/dWD98BnH))
-
-**Neurovia AI** — Deep Learning–Based Brain Tumor Detection ([Video Walkthrough ↗](https://lnkd.in/p/dERm7HQE))
-
-**PhishGuard** — Intelligent URL Phishing Threat Intelligence ([Video Walkthrough ↗](https://lnkd.in/p/drS9TNyP))
-
-**Symptom AI** — Diagnostic Intelligence System ([Video Walkthrough ↗](https://lnkd.in/p/dSzQ9-K6))
+| System | Focus | Demo |
+| :--- | :--- | :--- |
+| **ReviewScene AI** | Cinematic Review Intelligence | [Video Walkthrough ↗](https://lnkd.in/p/dUbFx6Z5) |
+| **Muvant OS** | Intelligent Relocation & Decision Intelligence | [Video Walkthrough ↗](https://lnkd.in/p/dWD98BnH) |
+| **Neurovia AI** | Deep Learning-Based Brain Tumor Detection | [Video Walkthrough ↗](https://lnkd.in/p/dERm7HQE) |
+| **PhishGuard** | Intelligent URL Phishing Threat Intelligence | [Video Walkthrough ↗](https://lnkd.in/p/drS9TNyP) |
+| **Symptom AI** | Diagnostic Intelligence System | [Video Walkthrough ↗](https://lnkd.in/p/dSzQ9-K6) |
 
 ---
 
-### 🛠️ Architectural Platforms
+### Architectural Platforms
 
-**🏛️ [ArcVault Hub](https://arcvault-hub.vercel.app/):** Full 20-system architecture catalog documenting inputs, inference workflows, failure-mode handling, and deterministic outputs.
-
-**🧩 [Decode Commits](https://decode-commit.vercel.app/):** Engineering retrospective console—GitHub records *what* happened; Decode Commits explains the architectural *why* behind commit history.
+| Platform | Overview | Link |
+| :--- | :--- | :--- |
+| **ArcVault Hub** | Full 20-system architecture catalog documenting inputs, inference workflows, failure-mode handling, and deterministic outputs. | [arcvault-hub.vercel.app ↗](https://arcvault-hub.vercel.app/) |
+| **Decode Commits** | Engineering retrospective console: GitHub records *what* happened; Decode Commits explains the architectural *why* behind commit history. | [decode-commit.vercel.app ↗](https://decode-commit.vercel.app/) |
 
 ---
 
-### 🎨 Published VS Code Extensions (`nayan-mle`)
+### Published VS Code Extensions (`nayan-mle`)
 
-**🌑 Nayan's Nocturne** — Zero-glare OLED matte black (`#09090e`) VS Code theme engineered with borderless UI chrome and semantic syntax separation.  
-👉 [VS Code Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayans-nocturne) · Install: `ext install nayan-mle.nayans-nocturne`
-
-**⚡ Nayan Prime** — High-precision dark workspace theme built for distraction-free ML and full-stack engineering.  
-👉 [VS Code Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayan-prime) · Install: `ext install nayan-mle.nayan-prime`
+| Theme | Design Spec | Marketplace & Install |
+| :--- | :--- | :--- |
+| **Nayan's Nocturne** | Zero-glare OLED matte black (`#09090e`) VS Code theme engineered with borderless UI chrome and semantic syntax separation. | [Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayans-nocturne)<br>`ext install nayan-mle.nayans-nocturne` |
+| **Nayan Prime** | High-precision dark workspace theme built for distraction-free ML and full-stack engineering. | [Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayan-prime)<br>`ext install nayan-mle.nayan-prime` |
 
 ---
 
