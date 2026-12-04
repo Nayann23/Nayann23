@@ -99,9 +99,8 @@ While the interface demos, utility packages, and video walkthroughs above are fu
 
 ---
 
-### Connect
-
-**[Portfolio ↗](https://nayan-portfolio-nine.vercel.app/)** &nbsp;·&nbsp; **[LinkedIn ↗](https://www.linkedin.com/in/nayan-darokar-468a85294/)** &nbsp;·&nbsp; **[reachout.nayan@gmail.com](mailto:reachout.nayan@gmail.com)**
+<sub>**Connect**</sub><br>
+<sub>[Portfolio ↗](https://nayan-portfolio-nine.vercel.app/) &nbsp;·&nbsp; [LinkedIn ↗](https://www.linkedin.com/in/nayan-darokar-468a85294/) &nbsp;·&nbsp; [Email ↗](mailto:reachout.nayan@gmail.com)</sub>
 ---
 
 <div align="left">
