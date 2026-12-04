@@ -61,10 +61,10 @@ Live video demonstrations showcasing pipeline execution, deterministic agent loo
 ### 🎨 Published VS Code Extensions (`nayan-mle`)
 
 **🌑 Nayan's Nocturne** — Zero-glare OLED matte black (`#09090e`) VS Code theme engineered with borderless UI chrome and semantic syntax separation.  
-👉 [VS Code Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayans-nocturne) · [GitHub Repo ↗](https://github.com/Nayann23/nayans-nocturne-vscode) · Install: `ext install nayan-mle.nayans-nocturne`
+👉 [VS Code Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayans-nocturne) · Install: `ext install nayan-mle.nayans-nocturne`
 
 **⚡ Nayan Prime** — High-precision dark workspace theme built for distraction-free ML and full-stack engineering.  
-👉 [VS Code Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayan-prime) · [GitHub Repo ↗](https://github.com/Nayann23/nayan-prime-vscode) · Install: `ext install nayan-mle.nayan-prime`
+👉 [VS Code Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayan-prime) · Install: `ext install nayan-mle.nayan-prime`
 
 ---
 
@@ -82,13 +82,13 @@ While the interface demos, utility packages, and video walkthroughs above are fu
   <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,js,react,nextjs,html,css,tailwind,nodejs,express,mongodb,postgres,mysql,docker,aws,vercel,vscode,pycharm,postman,figma&perline=11" alt="Tech Stack Icons" />
 </p>
 
-| Domain | Core Stack & Frameworks |
-|:---|:---|
-| **Agentic AI & LLMs** | Multi-Agent Orchestration, RAG Systems, LLM Workflows, Transformers, LangChain, Context Window Routing, Guardrails & Eval Harnesses |
-| **Applied ML & Deep Learning** | Python, PyTorch, TensorFlow, Scikit-Learn, OpenCV, NLP (spaCy, NLTK), Transfer Learning, Reinforcement Learning |
-| **Backend & Data Engineering** | FastAPI, Flask, Node.js, Express, SQL (PostgreSQL, MySQL, SQLite), MongoDB, FAISS Vector Search, REST APIs |
-| **Infra & Observability** | Docker, CI/CD Automation, AWS, Vercel, Model Deployment, Logging & Telemetry |
-| **Frontend & Interfaces** | JavaScript, React, Next.js, Tailwind CSS, HTML5, CSS3, GSAP, Lenis, Interactive Control Dashboards |
+| Domain                         | Core Stack & Frameworks                                                                                                             |
+| :----------------------------- | :---------------------------------------------------------------------------------------------------------------------------------- |
+| **Agentic AI & LLMs**          | Multi-Agent Orchestration, RAG Systems, LLM Workflows, Transformers, LangChain, Context Window Routing, Guardrails & Eval Harnesses |
+| **Applied ML & Deep Learning** | Python, PyTorch, TensorFlow, Scikit-Learn, OpenCV, NLP (spaCy, NLTK), Transfer Learning, Reinforcement Learning                     |
+| **Backend & Data Engineering** | FastAPI, Flask, Node.js, Express, SQL (PostgreSQL, MySQL, SQLite), MongoDB, FAISS Vector Search, REST APIs                          |
+| **Infra & Observability**      | Docker, CI/CD Automation, AWS, Vercel, Model Deployment, Logging & Telemetry                                                        |
+| **Frontend & Interfaces**      | JavaScript, React, Next.js, Tailwind CSS, HTML5, CSS3, GSAP, Lenis, Interactive Control Dashboards                                  |
 
 ---
 
