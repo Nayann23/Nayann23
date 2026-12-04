@@ -12,29 +12,24 @@
 
 > For the past 18 months, I have operated simultaneously as my own **Product Manager, ML Engineer, Backend Architect, and Frontend Developer**. Backed by an ex-MERN full-stack foundation, I operate across the entire stack—architecting **Multi-Agent Workflows, Source-Grounded RAG Pipelines, Edge Perception Systems, and Full-Stack Telemetry Interfaces** rather than stopping at isolated model notebooks.
 
-**Systems Over Notebooks:** Every pipeline is adversarially stress-tested against malformed inputs, latency spikes, and boundary conditions until execution is deterministic, observable, and schema-validated.
+> **Systems Over Notebooks:** Every pipeline is adversarially stress-tested against malformed inputs, latency spikes, and boundary conditions until execution is deterministic, observable, and schema-validated.
 
-**Industry Commendation:** Publicly reviewed and commended on LinkedIn by a **Senior AI Product Manager at Google** for systems thinking and technical execution on STARK OS ([Verification ↗](https://lnkd.in/p/eWJQX6kF)).
+> **Industry Commendation:** Publicly reviewed and commended on LinkedIn by a **Senior AI Product Manager at Google** for systems thinking and technical execution on STARK OS ([Verification ↗](https://lnkd.in/p/eWJQX6kF)).
 
-**Peer-Reviewed Research:** Author of two 2024 publications indexed in **IJCRT** covering neural conversational agents and acoustic voice conversion.
-
----
-
-## 🚀 Featured Architectures & Live Systems
-
-Live video demonstrations showcasing pipeline execution, deterministic agent loops, and end-to-end inference interfaces.
-
-### 🌟 Flagship Runtime: STARK OS
-
-**Autonomous Multi-Agent Documentation Intelligence & System Telemetry**
-
-**Dual-Agent Coordinated Runtime:** Coordinated perception and synthesis loops (`JARVIS` Document Navigator & `FRIDAY` Structured Extraction/Reviewer) operating over dense, unconstrained technical documentation.
-
-**Constrained Compute Execution:** Engineered for efficient local runtime inference with minimal token overhead, deterministic telemetry logs, and validated schema output.
-
-👉 [Watch STARK OS Runtime Demo on LinkedIn ↗](https://lnkd.in/p/eWJQX6kF)
+> **Peer-Reviewed Research:** Author of two 2024 publications indexed in **IJCRT** covering neural conversational agents and acoustic voice conversion.
 
 ---
+### Featured Architectures & Live Systems
+
+> **Flagship Runtime: STARK OS**  
+> *Autonomous Multi-Agent Documentation Intelligence & System Telemetry*
+>
+> * **Dual-Agent Coordinated Runtime:** Coordinated perception and synthesis loops (`JARVIS` Document Navigator and `FRIDAY` Structured Extraction/Reviewer) operating over dense, unconstrained technical documentation.
+> * **Constrained Compute Execution:** Engineered for efficient local runtime inference with minimal token overhead, deterministic telemetry logs, and validated schema output.
+>
+> **[Watch STARK OS Runtime Demo ↗](https://lnkd.in/p/eWJQX6kF)**
+
+> ---
 
 ### Additional High-Fidelity Systems & Walkthroughs
 
