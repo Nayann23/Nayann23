@@ -60,9 +60,11 @@ Live video demonstrations showcasing pipeline execution, deterministic agent loo
 
 ### 🎨 Published VS Code Extensions (`nayan-mle`)
 
-**🌑 [Nayan's Nocturne](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayans-nocturne)** ([Source ↗](https://github.com/Nayann23/nayans-nocturne-vscode)) — Zero-glare OLED matte black (`#09090e`) VS Code theme engineered with borderless UI chrome and semantic syntax separation (`ext install nayan-mle.nayans-nocturne`).
+**🌑 Nayan's Nocturne** — Zero-glare OLED matte black (`#09090e`) VS Code theme engineered with borderless UI chrome and semantic syntax separation.  
+👉 [VS Code Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayans-nocturne) · [GitHub Repo ↗](https://github.com/Nayann23/nayans-nocturne-vscode) · Install: `ext install nayan-mle.nayans-nocturne`
 
-**⚡ [Nayan Prime](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayan-prime)** ([Source ↗](https://github.com/Nayann23/nayan-prime-vscode)) — High-precision dark workspace theme built for distraction-free ML and full-stack engineering (`ext install nayan-mle.nayan-prime`).
+**⚡ Nayan Prime** — High-precision dark workspace theme built for distraction-free ML and full-stack engineering.  
+👉 [VS Code Marketplace ↗](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayan-prime) · [GitHub Repo ↗](https://github.com/Nayann23/nayan-prime-vscode) · Install: `ext install nayan-mle.nayan-prime`
 
 ---
 
