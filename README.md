@@ -10,11 +10,13 @@
 
 > *"I don't have a job title on my résumé. I have models behind real APIs, an evaluation habit, and 18 months of learning by shipping alone. What I offer is the bridge between a promising notebook and a service someone can rely on."*
 
-For the past 18 months, I have operated simultaneously as my own **Product Manager, ML Engineer, Backend Architect, and Frontend Developer**. Backed by an ex-MERN full-stack foundation, I operate across the entire stack—architecting **Multi-Agent Workflows, Source-Grounded RAG Pipelines, Edge Perception Systems, and Full-Stack Telemetry Interfaces** rather than stopping at isolated model notebooks.
+> For the past 18 months, I have operated simultaneously as my own **Product Manager, ML Engineer, Backend Architect, and Frontend Developer**. Backed by an ex-MERN full-stack foundation, I operate across the entire stack—architecting **Multi-Agent Workflows, Source-Grounded RAG Pipelines, Edge Perception Systems, and Full-Stack Telemetry Interfaces** rather than stopping at isolated model notebooks.
 
-- **Systems Over Notebooks:** Every pipeline is adversarially stress-tested against malformed inputs, latency spikes, and boundary conditions until execution is deterministic, observable, and schema-validated.
-- **Industry Commendation:** Publicly reviewed and commended on LinkedIn by a **Senior AI Product Manager at Google** for systems thinking and technical execution on STARK OS ([Verification ↗](https://lnkd.in/p/eWJQX6kF)).
-- **Peer-Reviewed Research:** Author of two 2024 publications indexed in **IJCRT** covering neural conversational agents and acoustic voice conversion.
+**Systems Over Notebooks:** Every pipeline is adversarially stress-tested against malformed inputs, latency spikes, and boundary conditions until execution is deterministic, observable, and schema-validated.
+
+**Industry Commendation:** Publicly reviewed and commended on LinkedIn by a **Senior AI Product Manager at Google** for systems thinking and technical execution on STARK OS ([Verification ↗](https://lnkd.in/p/eWJQX6kF)).
+
+**Peer-Reviewed Research:** Author of two 2024 publications indexed in **IJCRT** covering neural conversational agents and acoustic voice conversion.
 
 ---
 
@@ -23,30 +25,49 @@ For the past 18 months, I have operated simultaneously as my own **Product Manag
 Live video demonstrations showcasing pipeline execution, deterministic agent loops, and end-to-end inference interfaces.
 
 ### 🌟 Flagship Runtime: STARK OS
+
 **Autonomous Multi-Agent Documentation Intelligence & System Telemetry**
-- **Dual-Agent Coordinated Runtime:** Coordinated perception and synthesis loops (`JARVIS` Document Navigator & `FRIDAY` Structured Extraction/Reviewer) operating over dense, unconstrained technical documentation.
-- **Constrained Compute Execution:** Engineered for efficient local runtime inference with minimal token overhead, deterministic telemetry logs, and validated schema output.
+
+**Dual-Agent Coordinated Runtime:** Coordinated perception and synthesis loops (`JARVIS` Document Navigator & `FRIDAY` Structured Extraction/Reviewer) operating over dense, unconstrained technical documentation.
+
+**Constrained Compute Execution:** Engineered for efficient local runtime inference with minimal token overhead, deterministic telemetry logs, and validated schema output.
 
 👉 [Watch STARK OS Runtime Demo on LinkedIn ↗](https://lnkd.in/p/eWJQX6kF)
 
 ---
 
 ### 🎥 Additional High-Fidelity Systems & Walkthroughs
-- **ReviewScene AI** — Cinematic Review Intelligence ([Video Walkthrough ↗](https://lnkd.in/p/dUbFx6Z5))
-- **Muvant OS** — Intelligent Relocation & Decision Intelligence ([Video Walkthrough ↗](https://lnkd.in/p/dWD98BnH))
-- **Neurovia AI** — Deep Learning–Based Brain Tumor Detection ([Video Walkthrough ↗](https://lnkd.in/p/dERm7HQE))
-- **PhishGuard** — Intelligent URL Phishing Threat Intelligence ([Video Walkthrough ↗](https://lnkd.in/p/drS9TNyP))
-- **Symptom AI** — Diagnostic Intelligence System ([Video Walkthrough ↗](https://lnkd.in/p/dSzQ9-K6))
+
+**ReviewScene AI** — Cinematic Review Intelligence ([Video Walkthrough ↗](https://lnkd.in/p/dUbFx6Z5))
+
+**Muvant OS** — Intelligent Relocation & Decision Intelligence ([Video Walkthrough ↗](https://lnkd.in/p/dWD98BnH))
+
+**Neurovia AI** — Deep Learning–Based Brain Tumor Detection ([Video Walkthrough ↗](https://lnkd.in/p/dERm7HQE))
+
+**PhishGuard** — Intelligent URL Phishing Threat Intelligence ([Video Walkthrough ↗](https://lnkd.in/p/drS9TNyP))
+
+**Symptom AI** — Diagnostic Intelligence System ([Video Walkthrough ↗](https://lnkd.in/p/dSzQ9-K6))
 
 ---
 
 ### 🛠️ Architectural Platforms
-- **🏛️ [ArcVault Hub](https://arcvault-hub.vercel.app/):** Full 20-system architecture catalog documenting inputs, inference workflows, failure-mode handling, and deterministic outputs.
-- **🧩 [Decode Commits](https://decode-commit.vercel.app/):** Engineering retrospective console—GitHub records *what* happened; Decode Commits explains the architectural *why* behind commit history.
+
+**🏛️ [ArcVault Hub](https://arcvault-hub.vercel.app/):** Full 20-system architecture catalog documenting inputs, inference workflows, failure-mode handling, and deterministic outputs.
+
+**🧩 [Decode Commits](https://decode-commit.vercel.app/):** Engineering retrospective console—GitHub records *what* happened; Decode Commits explains the architectural *why* behind commit history.
+
+---
+
+### 🎨 Published VS Code Extensions (`nayan-mle`)
+
+**🌑 [Nayan's Nocturne](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayans-nocturne)** ([Source ↗](https://github.com/Nayann23/nayans-nocturne-vscode)) — Zero-glare OLED matte black (`#09090e`) VS Code theme engineered with borderless UI chrome and semantic syntax separation (`ext install nayan-mle.nayans-nocturne`).
+
+**⚡ [Nayan Prime](https://marketplace.visualstudio.com/items?itemName=nayan-mle.nayan-prime)** ([Source ↗](https://github.com/Nayann23/nayan-prime-vscode)) — High-precision dark workspace theme built for distraction-free ML and full-stack engineering (`ext install nayan-mle.nayan-prime`).
 
 ---
 
 ### 🔒 Architecture & Codebase Access
+
 While the interface demos, utility packages, and video walkthroughs above are fully accessible, several persistent backends (vector databases, multi-agent reasoning loops, and automated data pipelines) are spun up on-demand to manage cloud compute and token overhead. Across **130+ repositories**, 35+ end-to-end AI/ML systems are kept **Private by Design** to protect custom architectures.
 
 **Codebase Reviews & System Design:** Full repository access, execution logs, and architectural walkthroughs are available upon request for engineering teams and hiring leads via [LinkedIn](https://www.linkedin.com/in/nayan-darokar-468a85294/) or [email](mailto:reachout.nayan@gmail.com).
