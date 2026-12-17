@@ -18,6 +18,8 @@
 
 > **Peer-Reviewed Research:** Author of two 2024 publications indexed in **IJCRT** covering neural conversational agents and acoustic voice conversion.
 
+> **Competition Validated:** Scored 70% on code architecture at HackerRank Orchestrate 2026, even under a formatting spec mismatch against the competition's strict output rules.
+
 ---
 ### Featured Architectures & Live Systems
 
